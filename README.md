@@ -10,59 +10,6 @@ I believe the best way to master a new technology is by building something meani
 
 ### Applications
 
-#### [pressmark](https://github.com/lopatnov/pressmark) — Self-hosted RSS reader with a community feed
-
-A full-stack RSS aggregator combining personal subscriptions with a public community layer. Users subscribe to any RSS source, track read/unread state, and upvote articles — top-liked items surface on a shared community page. Includes daily email digests, 18 locales, and an admin panel for site configuration.
-
-![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat)
-![React](https://img.shields.io/badge/React_19-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&logoColor=white)
-![lucide-react](https://img.shields.io/badge/lucide--react-6B7280?style=flat)
-![Zustand](https://img.shields.io/badge/Zustand-orange?style=flat)
-![react-hook-form](https://img.shields.io/badge/react--hook--form-EC5990?style=flat&logo=reacthookform&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat)
-![react-i18next](https://img.shields.io/badge/react--i18next-26A69A?style=flat)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF_Core_10-512BD4?style=flat)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![nginx](https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![GPLv3](https://img.shields.io/badge/GPLv3-blue?style=flat)
-
----
-
-#### [mise](https://github.com/lopatnov/mise) — Self-hosted recipe manager
-
-A self-hosted recipe platform you fully own. Create recipes with ingredients, step-by-step instructions, and per-step photos. Discover recipes by tags and categories, import from any URL, bookmark favorites, and share publicly. Supports multiple users with role management and invite links. 33 languages · dark/light theme · print-optimized layouts.
-
-![Node.js](https://img.shields.io/badge/Node.js_24-339933?style=flat&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS_11-E0234E?style=flat&logo=nestjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB_8-47A248?style=flat&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-![bcrypt](https://img.shields.io/badge/bcrypt-6B7280?style=flat)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
-![React](https://img.shields.io/badge/React_19-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite_8-646CFF?style=flat&logo=vite&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query_5-FF4154?style=flat&logo=reactquery&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand_5-orange?style=flat)
-![React Router](https://img.shields.io/badge/React_Router_7-CA4245?style=flat&logo=reactrouter&logoColor=white)
-![Pico CSS](https://img.shields.io/badge/Pico_CSS-13C4A1?style=flat)
-![react-i18next](https://img.shields.io/badge/react--i18next-26A69A?style=flat)
-![Nodemailer](https://img.shields.io/badge/Nodemailer-0F9DCE?style=flat)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white)
-![nginx](https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white)
-![GPLv3](https://img.shields.io/badge/GPLv3-blue?style=flat)
-
----
-
 #### [translate](https://github.com/lopatnov/translate) — Local-first translation and speech API
 
 A self-hosted gRPC service for end-to-end speech and text translation — all models run locally with no cloud dependencies. Full cascade pipeline: speech-to-text (Whisper) → text translation (M2M-100, NLLB-200) → text-to-speech (Piper TTS). GPU acceleration via DirectML, CUDA, and Vulkan. Multiple translation models configurable by name, selected per request. Supports model warm-up, TTL eviction, and cross-instance gRPC forwarding (Redirect model type).
@@ -106,15 +53,79 @@ MCP server that exposes the [Lopatnov.Translate](https://github.com/lopatnov/tra
 
 ---
 
-#### [pdf-concatenator](https://github.com/lopatnov/pdf-concatenator) — PDF merge tool for Windows
+#### [pressmark](https://github.com/lopatnov/pressmark) — Self-hosted RSS reader with a community feed
 
-A Windows desktop utility for merging multiple PDF files into a single document. Manage a numbered file list, reorder and remove entries, set the output path and filename, then generate the merged PDF in one click.
+A full-stack RSS aggregator combining personal subscriptions with a public community layer. Users subscribe to any RSS source, track read/unread state, and upvote articles — top-liked items surface on a shared community page. Includes daily email digests, 18 locales, and an admin panel for site configuration.
 
-![.NET Framework](https://img.shields.io/badge/.NET_Framework_4.0-512BD4?style=flat&logo=dotnet&logoColor=white)
-![WinForms](https://img.shields.io/badge/WinForms-512BD4?style=flat&logo=dotnet&logoColor=white)
-![iTextSharp](https://img.shields.io/badge/iTextSharp-E01F27?style=flat)
-![WiX Toolset](https://img.shields.io/badge/WiX_Toolset-A52A2A?style=flat)
-![Apache 2.0](https://img.shields.io/badge/Apache_2.0-D22128?style=flat)
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&logoColor=white)
+![lucide-react](https://img.shields.io/badge/lucide--react-6B7280?style=flat)
+![Zustand](https://img.shields.io/badge/Zustand-orange?style=flat)
+![react-hook-form](https://img.shields.io/badge/react--hook--form-EC5990?style=flat&logo=reacthookform&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat)
+![react-i18next](https://img.shields.io/badge/react--i18next-26A69A?style=flat)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF_Core_10-512BD4?style=flat)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![nginx](https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![GPLv3](https://img.shields.io/badge/GPLv3-blue?style=flat)
+
+---
+
+#### [mise](https://github.com/lopatnov/mise) — Self-hosted recipe manager
+
+A self-hosted recipe platform you fully own. Create recipes with ingredients, step-by-step instructions, and per-step photos. Discover recipes by tags and categories, import from any URL, bookmark favorites, and share publicly. Supports multiple users with role management and invite links. 33 languages · dark/light theme · print-optimized layouts.
+
+![NestJS](https://img.shields.io/badge/NestJS_11-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js_24-339933?style=flat&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB_8-47A248?style=flat&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+![bcrypt](https://img.shields.io/badge/bcrypt-6B7280?style=flat)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite_8-646CFF?style=flat&logo=vite&logoColor=white)
+![React Query](https://img.shields.io/badge/React_Query_5-FF4154?style=flat&logo=reactquery&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand_5-orange?style=flat)
+![React Router](https://img.shields.io/badge/React_Router_7-CA4245?style=flat&logo=reactrouter&logoColor=white)
+![Pico CSS](https://img.shields.io/badge/Pico_CSS-13C4A1?style=flat)
+![react-i18next](https://img.shields.io/badge/react--i18next-26A69A?style=flat)
+![Nodemailer](https://img.shields.io/badge/Nodemailer-0F9DCE?style=flat)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white)
+![nginx](https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white)
+![GPLv3](https://img.shields.io/badge/GPLv3-blue?style=flat)
+
+---
+
+#### [yahtzee](https://github.com/lopatnov/yahtzee) - An atmospheric 3D Yahtzee game for the browser
+
+Yahtzee is the classic dice game of five dice and thirteen scoring categories. Each turn you get up to three rolls: keep the dice you like, re-roll the rest, then commit the result to one of the free rows on the scorecard. Every row can be filled only once, so the whole game is a series of small gambles — chase the big combinations while making sure nothing goes to waste.
+
+![JavaScript](https://img.shields.io/badge/JavaScript_ES2022-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
+![cannon-es](https://img.shields.io/badge/cannon--es-4A5568?style=flat)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat&logo=webgl&logoColor=white)
+![Web Audio API](https://img.shields.io/badge/Web_Audio_API-5B21B6?style=flat)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite_8-646CFF?style=flat&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![express-reverse-proxy](https://img.shields.io/badge/express--reverse--proxy_5-0F172A?style=flat)
+![Vitest](https://img.shields.io/badge/Vitest_5-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat)
+![Biome](https://img.shields.io/badge/Biome_2-2563EB?style=flat&logo=biome&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white)
+![Apache-2.0](https://img.shields.io/badge/Apache--2.0-blue?style=flat)
 
 ---
 
@@ -281,16 +292,19 @@ Modular namespace ecosystem for structured JavaScript applications. Dot-path nav
 
 ### Personal Tools
 
-This projects in my profile are simple personal tools created primarily for my own workflows and safe storage. They are shared publicly "as is" in case anyone finds the concepts or code snippets interesting or useful. Please don't expect comprehensive documentation, active maintenance, or English localization—these are built by me, for me.
+This projects in my profile are simple personal tools created primarily for my own workflows and safe storage. They are shared publicly "as is" in case anyone finds the concepts or code snippets interesting or useful.
 
-#### [linux-scripts](https://github.com/lopatnov/linux-scripts)
+#### [pdf-concatenator](https://github.com/lopatnov/pdf-concatenator) — PDF merge tool for Windows
 
-Auxiliary repository for Linux scripts
+A Windows desktop utility for merging multiple PDF files into a single document. Manage a numbered file list, reorder and remove entries, set the output path and filename, then generate the merged PDF in one click.
 
-![Windows](https://shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white)
-![WSL](https://shields.io/badge/WSL-494949?style=flat&logo=linux&logoColor=white)
-![Ubuntu](https://shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
-![Debian](https://shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
+![.NET Framework](https://img.shields.io/badge/.NET_Framework_4.0-512BD4?style=flat&logo=dotnet&logoColor=white)
+![WinForms](https://img.shields.io/badge/WinForms-512BD4?style=flat&logo=dotnet&logoColor=white)
+![iTextSharp](https://img.shields.io/badge/iTextSharp-E01F27?style=flat)
+![WiX Toolset](https://img.shields.io/badge/WiX_Toolset-A52A2A?style=flat)
+![Apache 2.0](https://img.shields.io/badge/Apache_2.0-D22128?style=flat)
+
+---
 
 #### [doc2html](https://github.com/lopatnov/doc2html)
 
@@ -309,6 +323,17 @@ Python script to convert a document (PDF, EPUB, XPS, MOBI, FB2, CBZ, images, ...
 ![Bionic](https://shields.io/badge/LM_Studio-Bionic-4CAF50?style=flat)
 ![LFM 2.5](https://shields.io/badge/LFM_2.5-LLM-8E44AD?style=flat&logo=openai&logoColor=white)
 ![PowerShell](https://shields.io/badge/PowerShell-Scripts-5391FE?style=flat&logo=powershell&logoColor=white)
+
+---
+
+#### [linux-scripts](https://github.com/lopatnov/linux-scripts)
+
+Auxiliary repository for Linux scripts
+
+![Windows](https://shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white)
+![WSL](https://shields.io/badge/WSL-494949?style=flat&logo=linux&logoColor=white)
+![Ubuntu](https://shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
+![Debian](https://shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
 
 ---
 
